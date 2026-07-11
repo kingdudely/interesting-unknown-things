@@ -61,3 +61,7 @@ wasm-ld file.o -o file.wasm --no-entry --export-all --allow-undefined
 
 # GitHub Actions
 * It gives you a VM for free (6 hour limit)
+* There is MacOS, Windows and Ubuntu - for now.
+
+# GitHub OAuth in an Single Page Application
+* You can use a `<form>` element to get the `access_token` from the `code`, so you do not require a backend.
