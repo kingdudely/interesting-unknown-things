@@ -5,6 +5,8 @@ cd emsdk
 ./emsdk install latest
 ./emsdk activate latest
 source ./emsdk_env.sh    # (or equivalent on Windows)
+
+# Unicorn.js has wasm build already
 git clone https://github.com/elliott-wen/unicorn.wasm.git
 cd unicorn.wasm
 mkdir -p build
@@ -15,3 +17,6 @@ emcmake cmake .. \
   -DCMAKE_C_FLAGS="-s ENVIRONMENT='web' -s MODULARIZE=1 -s EXPORT_ES6=1" \
   -DCMAKE_CXX_FLAGS="-s ENVIRONMENT='web' -s MODULARIZE=1 -s EXPORT_ES6=1"
 emmake make -j$(nproc)
+
+# Maybe I should make a GitHub extension that enables sudo mode and stuff, IDK.
+# GitHub action free VM in GitHub pages.
