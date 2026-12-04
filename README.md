@@ -1,7 +1,11 @@
-# Github Codespaces
+# GitHub
 * `lsblk` shows a 512 gigabyte drive that can be used for extra storage.
 * Every blank codespace is automatically logged into Docker account `codespacesdev`.
 * To run Windows in GitHub codespaces, click on [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/dockur/windows?devcontainer_path=.devcontainer%2F210+-+Tiny10%2Fdevcontainer.json&machine=standardLinux32gb) (or use CodeAnywhere)
+* `macos-latest` has an integrated GPU .
+* GitHub Actions gives you a VM for free (6 hour limit) -- There is MacOS, Windows and Ubuntu - for now.
+* You can use a `<form>` element to get the `access_token` from the `code`, so you do not require a backend.
+
 
 # ChromeOS
 * To open `Crosh`, do <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>.
@@ -61,14 +65,6 @@ wasm-ld file.o -o file.wasm --no-entry --export-all --allow-undefined
   const crashChrome1 = () => setInterval(() => history.replaceState(Math.random().toString().repeat(6767), Math.random().toString().repeat(6767), Math.random().toString().repeat(6767)), 1)
   const crashChrome2 = () => setInterval(() => history.pushState(Math.random().toString().repeat(6767), Math.random().toString().repeat(6767), Math.random().toString().repeat(6767)), 1)
   ```
-
-# GitHub Actions
-* It gives you a VM for free (6 hour limit)
-* There is MacOS, Windows and Ubuntu - for now.
-
-# GitHub OAuth in an Single Page Application
-* You can use a `<form>` element to get the `access_token` from the `code`, so you do not require a backend.
-
 
 # Jujutsu Shenanigans
 * Use `Second Wind` on a person whilst you have flight, and you will be able to trap them.
