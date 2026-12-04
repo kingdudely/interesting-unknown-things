@@ -32,13 +32,14 @@ lxc remote add canonical-images https://images.lxd.canonical.com --protocol=simp
 lxc launch canonical-images:IMAGE_NAME_HERE CONTAINER_NAME_HERE
 ```
 
-# Native binary/executable to WASM methods
+# WASM
 * Decompile it to a `.c`/`.cpp`/`.bc`/`.ll`/`.o` file and use `Emscripten` to turn it into WASM (don't forget to implement the imports).
 * Lift it to a `.bc`/`.ll` file and use `llc` and `wasm-ld` to turn it into WASM like so:
 ```sh
 llc -filetype=obj -mtriple=wasm32-unknown-unknown -march=wasm32 file.bc -o file.o
 wasm-ld file.o -o file.wasm --no-entry --export-all --allow-undefined
 ```
+* You can turn it back into a native library/executable by using `wasm2c` .
 
 # Installation scripts
 * Xpra: http://xpra.org/get-xpra.sh
@@ -49,6 +50,8 @@ wasm-ld file.o -o file.wasm --no-entry --export-all --allow-undefined
 
 # Roblox
 * ![image](https://github.com/user-attachments/assets/007f1a0c-551f-4a1b-b721-fe348448e4c8)
+* Animations are FE, therefore when Roblox releases UGC Animations for both R15 + R6, you can make FE invisibility .
+* The WASM build has a Luau compiler .
 
 # Chrome
 * ```javascript
@@ -65,3 +68,8 @@ wasm-ld file.o -o file.wasm --no-entry --export-all --allow-undefined
 
 # GitHub OAuth in an Single Page Application
 * You can use a `<form>` element to get the `access_token` from the `code`, so you do not require a backend.
+
+
+# Jujutsu Shenanigans
+* Use `Second Wind` on a person whilst you have flight, and you will be able to trap them.
+* Whilst dead, fly around quickly and to cause lag and destroy buildings.
